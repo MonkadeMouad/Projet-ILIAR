@@ -1,8 +1,12 @@
-# ILIAR - Projet de Conduite Autonome
+# ILiAR · Prédiction du braquage avec trois caméras
 
-## Description
-Ce projet s'inscrit dans le cadre de l'enseignement de l'IA et de la robotique à **ILIAR**. L'objectif est de concevoir un système de **conduite autonome** permettant à une voiture simulée de naviguer sur un circuit en prédisant l'angle de braquage à partir d'un flux vidéo. Le but final est d'optimiser la distance parcourue tout en restant dans sa voie.
-![alt text](image.png)
+Projet collectif réalisé à l’Université de Lorraine avec Hamza Amrani. Le véhicule simulé dans Gazebo prédit son angle de braquage à partir de trois vues synchronisées. Le jeu de données compte environ 25 000 observations.
+
+J’ai participé à la synchronisation des images et des commandes, à l’entraînement de ResNet18 et MobileNetV2 avec PyTorch et à l’intégration ONNX dans ROS2. Le rapport donne une MAE de validation de 0,3157 pour MobileNetV2 à l’époque 4 sur des cibles normalisées. La mesure porte sur l’erreur de prédiction dans ce jeu de validation.
+
+![Véhicule simulé dans Gazebo et vues des trois caméras](image.png)
+
+[Étude de cas et figures d’entraînement](https://mouad-monkade.vercel.app/fr/work/iliar/)
 
 ## Utilisation des fichiers de lancement
 
